@@ -1,0 +1,14 @@
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\bin\Debug\net9.0\avaliativa.exe
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\bin\Debug\net9.0\avaliativa.deps.json
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\bin\Debug\net9.0\avaliativa.runtimeconfig.json
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\bin\Debug\net9.0\avaliativa.dll
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\bin\Debug\net9.0\avaliativa.pdb
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.AssemblyInfoInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.AssemblyInfo.cs
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.csproj.CoreCompileInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.dll
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\refint\avaliativa.dll
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.pdb
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\avaliativa.genruntimeconfig.cache
+C:\Users\Nathan\Documents\Aula-C#\avaliativa\obj\Debug\net9.0\ref\avaliativa.dll

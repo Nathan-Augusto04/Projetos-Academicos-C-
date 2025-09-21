@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "avaliativa", "avaliativa\avaliativa.csproj", "{085DC93F-9606-D47F-99AF-D258AD048EFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "projetoCs", "projetoCs\projetoCs.csproj", "{D98A5F8D-18C4-5930-B0EF-D77A61B0F0B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{085DC93F-9606-D47F-99AF-D258AD048EFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{085DC93F-9606-D47F-99AF-D258AD048EFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{085DC93F-9606-D47F-99AF-D258AD048EFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{085DC93F-9606-D47F-99AF-D258AD048EFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D98A5F8D-18C4-5930-B0EF-D77A61B0F0B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D98A5F8D-18C4-5930-B0EF-D77A61B0F0B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D98A5F8D-18C4-5930-B0EF-D77A61B0F0B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D98A5F8D-18C4-5930-B0EF-D77A61B0F0B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {923AF293-0E46-45FB-8991-5E9A28A86850}
+	EndGlobalSection
+EndGlobal

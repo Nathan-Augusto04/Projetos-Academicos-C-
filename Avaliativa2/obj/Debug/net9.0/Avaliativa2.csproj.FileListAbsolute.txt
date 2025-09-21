@@ -1,0 +1,14 @@
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.AssemblyInfoInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.AssemblyInfo.cs
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.csproj.CoreCompileInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\bin\Debug\net9.0\Avaliativa2.exe
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\bin\Debug\net9.0\Avaliativa2.deps.json
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\bin\Debug\net9.0\Avaliativa2.runtimeconfig.json
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\bin\Debug\net9.0\Avaliativa2.dll
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\bin\Debug\net9.0\Avaliativa2.pdb
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.dll
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\refint\Avaliativa2.dll
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.pdb
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\Avaliativa2.genruntimeconfig.cache
+C:\Users\Nathan\Documents\Aula-C#\Avaliativa2\obj\Debug\net9.0\ref\Avaliativa2.dll

@@ -1,0 +1,14 @@
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\bin\Debug\net9.0\projetoCs.exe
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\bin\Debug\net9.0\projetoCs.deps.json
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\bin\Debug\net9.0\projetoCs.runtimeconfig.json
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\bin\Debug\net9.0\projetoCs.dll
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\bin\Debug\net9.0\projetoCs.pdb
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.AssemblyInfoInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.AssemblyInfo.cs
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.csproj.CoreCompileInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.dll
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\refint\projetoCs.dll
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.pdb
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\projetoCs.genruntimeconfig.cache
+C:\Users\Nathan\Documents\Aula-C#\projetoCs\obj\Debug\net9.0\ref\projetoCs.dll

@@ -1,0 +1,14 @@
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.AssemblyInfoInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.AssemblyInfo.cs
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.csproj.CoreCompileInputs.cache
+C:\Users\Nathan\Documents\Aula-C#\prova\bin\Debug\net9.0\prova.exe
+C:\Users\Nathan\Documents\Aula-C#\prova\bin\Debug\net9.0\prova.deps.json
+C:\Users\Nathan\Documents\Aula-C#\prova\bin\Debug\net9.0\prova.runtimeconfig.json
+C:\Users\Nathan\Documents\Aula-C#\prova\bin\Debug\net9.0\prova.dll
+C:\Users\Nathan\Documents\Aula-C#\prova\bin\Debug\net9.0\prova.pdb
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.dll
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\refint\prova.dll
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.pdb
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\prova.genruntimeconfig.cache
+C:\Users\Nathan\Documents\Aula-C#\prova\obj\Debug\net9.0\ref\prova.dll
